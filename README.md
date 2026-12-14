@@ -1,5 +1,5 @@
 
-# 🧠 OmniGateway (Ultimate Enterprise Edition)
+# 🧠 APIGuardian (Ultimate Enterprise Edition)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
@@ -20,14 +20,14 @@
 ---
 
 ## 📸 System Visualizer
-![OmniGateway Visual Preview](assets/preview.svg)
+![APIGuardian Visual Preview](assets/preview.svg)
 
 ---
 
 ## 🌟 Overview
-OmniAPI Gateway is a high-performance, autonomous, self-healing API gateway designed to eliminate downtime caused by schema drift in complex microservice landscapes.
+APIGuardian is an advanced, AI-powered security sentinel designed to sit in front of mission-critical REST APIs, blocking sophisticated injection attacks and BOLA breaches in real-time.
 
-OmniGateway represents the pinnacle of autonomous, high-availability software design, crafted to meet the rigorous demands of modern cloud-native environments. Whether managing traffic or enforcing security policies, this suite ensures your infrastructure remains robust, self-aware, and threat-resistant.
+APIGuardian represents the pinnacle of autonomous, high-availability software design, crafted to meet the rigorous demands of modern cloud-native environments. Whether managing traffic or enforcing security policies, this suite ensures your infrastructure remains robust, self-aware, and threat-resistant.
 
 ---
 
@@ -36,7 +36,7 @@ Our system architecture leverages a non-blocking, event-driven reactive pipeline
 
 ```
 +-----------------------------------------------------------------------------------+
-|                            OMNIGATEWAY CLUSTER NODE              |
+|                            APIGUARDIAN CLUSTER NODE              |
 +-----------------------------------------------------------------------------------+
        |                                  |                                  |
        v                                  v                                  v
@@ -54,17 +54,17 @@ Our system architecture leverages a non-blocking, event-driven reactive pipeline
 
 ## 🔬 Key Modules & Functionality
 
-### 1. Autonomous Schema Auto-Patcher (`src/synths/patcher.js`)
-An intelligent heuristic engine that identifies structural discrepancies in incoming payloads and automatically remaps them to the expected upstream schema.
+### 1. AI-Semantic Intent Analyzer (`src/sentinel/analyzer.js`)
+Uses advanced heuristic pattern matching to detect and neutralize zero-day SQLi, XSS, and command injection attacks by understanding the semantic meaning behind payload data.
 
-### 2. High-Throughput Proxy Router (`src/proxy/handler.js`)
-Optimized asynchronous proxy handling designed to minimize latency while maintaining strict request/response tracking.
+### 2. BOLA Authorization Monitor (`src/sentinel/bola.js`)
+Monitors all resource access attempts across different tenant boundaries. If a request attempts to access an unauthorized object via predictable ID incrementation, APIGuardian immediately flags and blocks the breach.
 
-### 3. Enterprise Rate-Limiter (`src/middleware/rateLimit.js`)
-Implements a strict token-bucket algorithm to protect your backend microservices from traffic spikes and potential distributed denial-of-service (DDoS) attempts.
+### 3. Enterprise Security Firewall (`src/middleware/firewall.js`)
+The central nervous system of the shield. It orchestrates the analysis of incoming headers, bodies, and paths before passing the request to your core microservices.
 
-### 4. Structured Audit Logger (`src/logger.js`)
-Provides complete JSON-formatted observability into gateway operations, essential for enterprise debugging and security auditing.
+### 4. Security Audit Event Logger (`src/middleware/logger.js`)
+Generates comprehensive, timestamped audit logs for every detected threat, allowing security teams to conduct forensic post-mortems after an attack simulation.
 
 
 ---
@@ -80,8 +80,8 @@ Before initiating deployment, ensure your production cluster meets the following
 Run the following command in your terminal to initialize the environment automatically:
 ```bash
 # Cloning your instance
-git clone https://github.com/samarkumar3457/omnigateway.git
-cd omnigateway
+git clone https://github.com/samarkumar3457/apiguardian.git
+cd apiguardian
 
 # Dependency Resolution
 npm install --production
@@ -99,7 +99,7 @@ For normal operators, follow these comprehensive steps to ensure successful serv
 ---
 
 ## 💻 Developer API Reference
-For advanced users integrating OmniGateway into larger ecosystems, utilize the following interface:
+For advanced users integrating APIGuardian into larger ecosystems, utilize the following interface:
 
 ```javascript
 import { CoreEngine } from './src/server.js';
@@ -116,7 +116,7 @@ const response = await engine.process({
 ---
 
 ## 🛡️ Security & Compliance
-OmniGateway adheres to top-tier security standards, including automated threat neutralization and audit-ready JSON logging for all system events.
+APIGuardian adheres to top-tier security standards, including automated threat neutralization and audit-ready JSON logging for all system events.
 
 ---
 
@@ -128,4 +128,4 @@ OmniGateway adheres to top-tier security standards, including automated threat n
 ---
 
 ## 🛡️ License & Contributing
-This repository is licensed under the MIT License. We welcome contributions from the enterprise engineering community to ensure OmniGateway continues to push the boundaries of autonomous infrastructure.
+This repository is licensed under the MIT License. We welcome contributions from the enterprise engineering community to ensure APIGuardian continues to push the boundaries of autonomous infrastructure.
