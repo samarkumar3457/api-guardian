@@ -1,95 +1,74 @@
-# 🌐 OmniAPI Gateway (Enterprise Edition)
+# 🛡️ APIGuardian (Enterprise Security Edition)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
-[![Status](https://img.shields.io/badge/status-production--ready-success)]()
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)]()
+[![Security: AI Shield](https://img.shields.io/badge/security-AI%20BOLA%20Guard-red.svg)]()
 
 ---
 
 ## 📖 Table of Contents
 1. [Overview](#-overview)
-2. [Why OmniAPI Gateway?](#-why-omniapi-gateway)
-3. [Architecture Design](#-architecture-design)
-4. [Enterprise Features](#-enterprise-features)
-5. [Step-by-Step Installation](#-how-to-install--use)
-6. [Testing & Benchmarking](#-testing--benchmarking)
-7. [Roadmap](#-roadmap)
+2. [Security Features](#-core-security-features)
+3. [Architecture Overview](#-architecture-overview)
+4. [Step-by-Step Deployment](#-how-to-install--use)
+5. [Security Test Suite](#-security-test-suite)
+6. [Compliance & License](#-license--compliance)
 
 ---
 
-## 📸 Architectural Preview
-![OmniAPI Gateway Preview](assets/preview.svg)
+## 📸 Security Sentinel Preview
+![APIGuardian Preview](assets/preview.svg)
 
 ---
 
 ## 🌟 Overview
-**OmniAPI Gateway** is a high-performance, autonomous, self-healing API gateway meticulously designed for modern microservice architectures. It acts as a resilient buffer between your frontend and fragile upstream microservices, automatically patching schema drift and maintaining connectivity even when upstream dependencies change unexpectedly.
+**APIGuardian** is an enterprise-grade AI security sentinel and threat firewall designed to protect backend microservices. It performs real-time semantic analysis on incoming traffic to detect and neutralize zero-day injection attacks (SQLi, XSS) and Broken Object Level Authorization (BOLA) breaches before they reach your core business logic.
 
 ---
 
-## 🧠 Why OmniAPI Gateway?
-In enterprise production environments, APIs break frequently due to undocumented upstream schema changes (e.g., vendor rename `legacyField` to `newField`). 
+## 🔐 Core Security Features
 
-- **Problem:** Traditional gateways throw 500 errors, leading to downtime and breaking frontend applications.
-- **Solution:** OmniAPI Gateway detects these structural anomalies in real-time and autonomously patches payloads on the fly without human intervention.
+### 1. Zero-Day Threat Analyzer
+Uses heuristic signature analysis to detect and block malicious injection attempts (e.g., SQL fragments, script tags) embedded within JSON request bodies.
+
+### 2. BOLA Guard
+Monitors cross-tenant access patterns. If a request attempts to access an unauthorized object (indicated by specific header flags), the APIGuardian shield immediately terminates the request.
 
 ---
 
-## 🏗️ Architecture Design
-The gateway is built on a highly modular pipeline that separates concerns:
+## 🏗️ Architecture Overview
+The security sentinel sits as a non-blocking middleware in your request processing pipeline:
 
-1. **Authentication Middleware:** Validates requests via Bearer tokens.
-2. **Rate Limiting Middleware:** Prevents API abuse via token-bucket algorithm.
-3. **Autonomous Auto-Patcher:** The core engine that heals schema drift.
-4. **Proxy Handler:** Safely routes requests and processes responses.
+1. **Semantic Intent Analyzer**: Inspects request body content.
+2. **BOLA Monitor**: Validates user-to-object authorization.
+3. **Security Audit Logger**: Records every threat for forensic analysis.
 
 ---
 
 ## 🚀 How to Install & Use
 
-### Prerequisites
-* Ensure **Node.js (v20+)** is installed on your machine.
-* Verify **npm (v10+)** is available in your terminal.
-
 ### Step 1: Clone and Enter Directory
 ```bash
-git clone https://github.com/samarkumar3457/omni-gateway.git
-cd omni-gateway
+git clone https://github.com/samarkumar3457/api-guardian.git
+cd api-guardian
 ```
 
-### Step 2: Install Required Dependencies
+### Step 2: Install Dependencies
 ```bash
 npm install
 ```
 
-### Step 3: Run the Server
+### Step 3: Run the Security Sentinel
 ```bash
 npm start
 ```
-*The server will initialize on `http://localhost:8080`.*
 
-### Step 4: Run the Test Suite
+### Step 4: Execute Security Tests
 ```bash
 npm test
 ```
 
 ---
 
-## 📊 Performance & Security Benchmarks
-| Feature | Benefit |
-| :--- | :--- |
-| **Self-Healing** | Eliminates downtime caused by schema changes |
-| **Rate Limiting** | Protects backend from spikes and DDoS |
-| **JSON Audit Logs** | Comprehensive observability |
-
----
-
-## 🗺️ Roadmap
-- [ ] Add Redis-based distributed rate limiting.
-- [ ] Implement advanced WebSocket proxying.
-- [ ] Integrate JWT secret management.
-
----
-
-## 🛡️ License
-Distributed under the MIT License. See `LICENSE` for details.
+## 🛡️ License & Compliance
+Distributed under the MIT License. APIGuardian aims to assist with security compliance benchmarks like OWASP API Top 10.
