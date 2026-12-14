@@ -1,7 +1,7 @@
 {
-  "name": "synapse-mesh",
+  "name": "vector-core",
   "version": "1.0.0",
-  "description": "SynapseMesh: Decentralized Autonomous Multi-Agent OS & ZK-WASM Mesh",
+  "description": "VectorCore: Decentralized Autonomous Multi-Agent OS & ZK-WASM Mesh",
   "main": "src/mesh.js",
   "type": "module",
   "scripts": {
@@ -14,7 +14,7 @@
     "decentralized",
     "wasm",
     "autonomous",
-    "mesh"
+    "vector"
   ],
   "author": "Samar Kumar",
   "license": "MIT"

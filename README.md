@@ -1,4 +1,4 @@
-# 🧠 SynapseMesh
+# 🧠 VectorCore
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
@@ -9,9 +9,9 @@
 
 ## 🌟 Executive Summary
 
-**SynapseMesh** is a next-generation, autonomous decentralized multi-agent operating system and execution mesh designed for distributed artificial intelligence. In traditional multi-agent architectures, agents rely on centralized orchestration servers and lack secure, hardware-isolated execution boundaries. 
+**VectorCore** is a next-generation, autonomous decentralized multi-agent operating system and execution mesh designed for distributed artificial intelligence. In traditional multi-agent architectures, agents rely on centralized orchestration servers and lack secure, hardware-isolated execution boundaries. 
 
-SynapseMesh solves this by combining **Peer-to-Peer (P2P) agent consensus**, **Self-Synthesizing WebAssembly (WASM) ephemeral enclaves**, and **Zero-Knowledge (ZK) encrypted distributed memory graphs**. It empowers specialized AI agents to collaborate autonomously, write and execute code safely in sandbox enclaves, and synchronize state across decentralized nodes with absolute privacy and cryptographic verification.
+VectorCore solves this by combining **Peer-to-Peer (P2P) agent consensus**, **Self-Synthesizing WebAssembly (WASM) ephemeral enclaves**, and **Zero-Knowledge (ZK) encrypted distributed vector memory graphs**. It empowers specialized AI agents to collaborate autonomously, write and execute code safely in sandbox enclaves, and synchronize state across decentralized nodes with absolute privacy and cryptographic verification.
 
 ---
 
@@ -21,7 +21,7 @@ The system is architected around four core pillars that operate synchronously ac
 
 ```
 +-----------------------------------------------------------------------------------+
-|                            SYNAPSEMESH CLUSTER NODE                               |
+|                             VECTORCORE CLUSTER NODE                               |
 +-----------------------------------------------------------------------------------+
        |                                  |                                  |
        v                                  v                                  v
@@ -33,7 +33,7 @@ The system is architected around four core pillars that operate synchronously ac
        +----------------------------------+----------------------------------+
                                           |
                                           v
-                   [ Distributed ZK-Encrypted Memory Graph ]
+                   [ Distributed ZK-Encrypted Vector Memory Graph ]
                                           |
                                           v
                    [ Self-Synthesizing WASM Sandbox Enclave ]
@@ -72,8 +72,8 @@ The system is architected around four core pillars that operate synchronously ac
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/samarkumar3457/synapse-mesh.git
-cd synapse-mesh
+git clone https://github.com/samarkumar3457/vector-core.git
+cd vector-core
 ```
 
 ### Step 2: Install Dependencies
@@ -90,7 +90,7 @@ npm start
 
 ## 💻 Code Example: Dispatching a Swarm Task
 
-Here is how nodes and agents interact programmatically within SynapseMesh:
+Here is how nodes and agents interact programmatically within VectorCore:
 
 ```javascript
 import { SwarmMesh } from './src/mesh.js';
@@ -112,7 +112,7 @@ console.log("Execution Result:", result);
 
 ## 📊 Performance Metrics & Benchmarks
 
-| Metric | SynapseMesh Benchmark | Traditional Centralized LLM Agent |
+| Metric | VectorCore Benchmark | Traditional Centralized LLM Agent |
 | :--- | :--- | :--- |
 | **Execution Isolation** | Hardware-grade WASM Enclave | Host Process / Docker |
 | **Memory Sync Security** | ZK-Proof Cryptographic Hash | Plaintext Database Sync |
