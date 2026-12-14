@@ -1,0 +1,21 @@
+{
+  "name": "cognitive-swarm-mesh",
+  "version": "1.0.0",
+  "description": "Autonomous Decentralized Multi-Agent Mesh with Self-Synthesizing WASM Enclaves and Zero-Knowledge Memory Sync",
+  "main": "src/mesh.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/mesh.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-agents",
+    "multi-agent",
+    "decentralized",
+    "wasm",
+    "autonomous",
+    "swarm"
+  ],
+  "author": "Samar Kumar",
+  "license": "MIT"
+}
