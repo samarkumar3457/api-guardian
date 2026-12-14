@@ -1,7 +1,7 @@
 {
-  "name": "cognitive-swarm-mesh",
+  "name": "synapse-mesh",
   "version": "1.0.0",
-  "description": "Autonomous Decentralized Multi-Agent Mesh with Self-Synthesizing WASM Enclaves and Zero-Knowledge Memory Sync",
+  "description": "SynapseMesh: Decentralized Autonomous Multi-Agent OS & ZK-WASM Mesh",
   "main": "src/mesh.js",
   "type": "module",
   "scripts": {
@@ -14,7 +14,7 @@
     "decentralized",
     "wasm",
     "autonomous",
-    "swarm"
+    "mesh"
   ],
   "author": "Samar Kumar",
   "license": "MIT"
