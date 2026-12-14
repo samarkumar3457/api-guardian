@@ -1,19 +1,17 @@
 {
   "name": "omni-gateway",
   "version": "1.0.0",
-  "description": "OmniGateway: Autonomous Self-Healing API Gateway & AI Threat Defense Shield",
+  "description": "OmniAPI Gateway: Autonomous Self-Healing API Gateway & Schema Auto-Patcher",
   "main": "src/gateway.js",
   "type": "module",
   "scripts": {
-    "start": "node src/gateway.js",
-    "test": "node --test"
+    "start": "node src/gateway.js"
   },
   "keywords": [
     "api-gateway",
     "self-healing",
-    "security-shield",
-    "ai-agents",
-    "bola-protection"
+    "schema-drift",
+    "autonomous"
   ],
   "author": "Samar Kumar",
   "license": "MIT"

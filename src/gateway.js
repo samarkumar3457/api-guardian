@@ -1,56 +1,34 @@
 /**
- * OmniGateway - Core Autonomous API Gateway & Security Shield
+ * OmniAPI Gateway - Autonomous Self-Healing API Gateway & Schema Auto-Patcher
  */
-import { ApiSecuritySentinel } from './security.js';
-import { SchemaAutoPatcher } from './synths.js';
-
-export class OmniGateway {
-  constructor(port = 8080) {
-    this.port = port;
-    this.sentinel = new ApiSecuritySentinel();
-    this.patcher = new SchemaAutoPatcher();
+export class SchemaAutoPatcher {
+  constructor() {
+    this.patchedEndpoints = new Map();
   }
-
-  async start() {
-    console.log("==================================================");
-    console.log("[OmniGateway] Initializing Enterprise API Gateway & Shield...");
-    console.log("==================================================
-");
-  }
-
-  async handleIncomingRequest(path, headers, body) {
-    console.log("[OmniGateway] Incoming request -> " + path);
-    
-    // 1. Security Inspection (Project #3)
-    const securityCheck = this.sentinel.inspectRequest(path, headers, body);
-    if (!securityCheck.allowed) {
-      return { status: 403, error: securityCheck.reason };
+  detectAndHealDrift(endpoint, upstreamResponse) {
+    console.log("[SchemaAutoPatcher] Scanning upstream schema for drift on: " + endpoint);
+    if (upstreamResponse && upstreamResponse.legacyField && !upstreamResponse.newField) {
+      console.log("[Self-Healing] Schema drift detected! Auto-mapping legacyField -> newField on the fly.");
+      upstreamResponse.newField = upstreamResponse.legacyField;
+      delete upstreamResponse.legacyField;
+      this.patchedEndpoints.set(endpoint, Date.now());
     }
-
-    // 2. Upstream Proxy & Self-Healing (Project #1)
-    let mockUpstreamResponse = { legacyField: "UserData-XYZ", status: "Active" };
-    const healedResponse = this.patcher.detectAndHealDrift(path, mockUpstreamResponse);
-
-    return {
-      status: 200,
-      gateway: "OmniGateway-Mesh-v1.0",
-      security: "Protected",
-      data: healedResponse,
-      timestamp: Date.now()
-    };
+    return upstreamResponse;
   }
 }
 
-// Run Gateway Demonstration
-const gateway = new OmniGateway();
-await gateway.start();
+export class OmniApiGateway {
+  constructor() {
+    this.patcher = new SchemaAutoPatcher();
+  }
+  async proxyRequest(endpoint, payload) {
+    console.log("[OmniApiGateway] Routing request to upstream service: " + endpoint);
+    const healed = this.patcher.detectAndHealDrift(endpoint, payload);
+    return { status: 200, gateway: "OmniAPI-Gateway-v1.0", data: healed, timestamp: Date.now() };
+  }
+}
 
-console.log("--- Test Case 1: Normal Request with Schema Drift ---");
-const res1 = await gateway.handleIncomingRequest("/api/v1/user", {}, { userId: 101 });
-console.log("Response:", res1, "
-");
-
-console.log("--- Test Case 2: Malicious Attack Simulation ---");
-const res2 = await gateway.handleIncomingRequest("/api/v1/user", {}, { query: "SELECT * FROM users; DROP TABLE users;" });
-console.log("Response:", res2, "
-");
+const gw = new OmniApiGateway();
+console.log("--- Testing OmniAPI Gateway Self-Healing ---");
+const result = await gw.proxyRequest("/api/v1/data", { legacyField: "UserData-123" });
+console.log("Gateway Response:", result);
