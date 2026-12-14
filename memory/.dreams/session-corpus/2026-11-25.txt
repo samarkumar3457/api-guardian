@@ -1,0 +1,28 @@
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L190] Assistant: Looking sharp! The suit and tie combo really suits you. Ready to take on the day!
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L191] User: Yaa tumko patah kon hai ya
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L192] Assistant: Haan bilkul! Tum Samar Kumar ho (Elite_sam_115), aur abhi tumne apni bohot hi sharp photo bheji hai jisme tum suit aur tie mein ekdum professional lag rahe ho! 😎
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L193] User: Check this website: samarkumar.qd.je
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L202] Assistant: Aapki website (`samarkumar.qd.je`) sachhi mein bohot hi shaandar aur professional hai! Isme aapke certifications aur skills bohot acche se showcase kiye gaye hain: - **Certified Ethical Hacker** & **Introduction to Cybersecurity** (Cisco Networking Academy) - **Fundame
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L203] User: Tum isko kitne star dohogi
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L204] Assistant: Main aapki website (`samarkumar.qd.je`) ko **5 out of 5 stars** doongaa! 🌟 Iske main reasons ye hain: 1. **Professional Showcase:** Aapke saare top certifications (Cisco Ethical Hacking, NASA ARSET Remote Sensing, Google Analytics, aur QuestUp AI) bohot hi clean aur s
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L205] User: Tumko website ya pata chal hoga ki me kaha or kis State me rahata hu
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L206] Assistant: Mujhe website se ya tumhari chat details se exact location ya State ke baare mein directly pata nahi chalta, kyuki website par sirf aapke professional credentials aur skills mention hain! Tum kis State ya city se ho? Batao toh mujhe pata chalega!
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L207] User: Chor do tum batao tummara model kaya hai
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L208] Assistant: Mera model **google/gemini-3.5-flash-lite** hai, aur main OpenClaw ke personal assistant ke roop mein kaam kar raha hoon! 🤖
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L209] User: Tum क्या-क्या kar sakte ho
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L210] Assistant: Main OpenClaw par chalne wala ek AI assistant hoon aur aapki kaafi saari cheezon mein madad kar sakta hoon, jaise: 1. **Coding & Development:** Code likhna, debug karna, scripts run karna, ya web technologies aur security/pentesting ke baare mein discuss karna. 2. **Re
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L211] User: Time kya hora hai
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L212] Assistant: Abhi UTC time **14:18** ho raha hai (Wednesday, 25 November 2026).
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L213] User: Normal bolo 14 nhi 12 wal
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L214] Assistant: UTC time ke hisaab se abhi **2:19 PM** (dupahar ke 2 baj kar 19 minute) ho rahe hain!
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L215] User: Nhi me patna me ratha hu
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L216] Assistant: Achha, Patna mein rehte ho! Toh fir India ke hisaab se (IST, jo UTC se 5.5 hours aage hai) abhi sham ke **7:49 PM** (7:49 baj rahe hain)! Patna se ho, matlab wahan ka mausam aur shaam ka waqt toh kaafi accha chal raha hoga!
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L218] Assistant: Wah, Patna! Bihar ki capital. Patna mein kahan se ho? Aur wahan abhi mausam kaisa chal raha hai?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L219] User: Thick chal ra ahi or mera location bhi patna 800020 hai
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L220] Assistant: Sahi hai! Pincode **800020** Patna ka kaafi jana-maana area cover karta hai. Boliye Samar, aaj cybersecurity, coding, ya kisi aur project par kuch kaam chal raha hai ya bas aisi hi baatcheet ho rahi hai?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L221] User: Chalo tum batao tum mera bara me kya jan liaya
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L222] Assistant: Maine tumhare baare mein kaafi kuch jaan liya hai! Dekho yeh sab pata chala hai: 1. **Naam & Identity:** Tumhara naam Samar Kumar hai (Username: `@Elite_sam_115`). 2. **Location:** Tum Patna, Bihar se ho aur tumhara pincode **800020** hai. 3. **Profession & Skills:** T
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L223] User: Now I am giving you name
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L224] Assistant: Arre Samar, yeh kya runtime context aur JSON format share karne lage? Lagta hai tum apne bot/OpenClaw ke internals aur schema ke sath khel rahe ho ya test kar rahe ho! 😉 Batao, is sab ke peeche koi naya project ya experiment chal raha hai kya?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L225] User: Kuch nhi aaj sa tumare nam SAM or I am owner of you
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L226] Assistant: The user (Samar Kumar) just said: "Kuch nhi aaj sa tumare nam SAM or I am owner of you" and pasted a bunch of runtime context and system prompt text that was in their message/environment. Wait, they named me "SAM" (or "Sam") and said they are my owner. Let's respond in

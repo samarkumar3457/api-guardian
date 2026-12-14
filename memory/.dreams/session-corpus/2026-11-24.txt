@@ -1,0 +1,36 @@
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L2] User: Reply in one short line: Qwen 3.8 27B is live
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L12] Assistant: ✅ New session started.
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L13] User: Reply in one short line: Qwen 3.8 27B is liv
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L19] Assistant: I couldn't deliver my reply because of a network problem. Please ask again.
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L20] User: Reply in one short line: Qwen 3.8 27B is liv
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L25] User: Reply in one short line: Qwen 3.8 27B is live.
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L32] User: Hi, aaj tum ChatGPT jaisa lean aur direct reply de sakte ho?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L36] Assistant: Haan, bilkul. Seedha aur short replies dunga. Kya kaam hai?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L37] User: Is image mein kya hai?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L42] User: _"1. HTTP aur HTTPS mein 1 line ka fark batao"_, phir
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L46] Assistant: Samar bhai, pehle point ka jawab: **HTTP vs HTTPS — 1 line:** HTTP plain-text hai (bina encryption), HTTPS wahi HTTP hai par TLS encryption ke saath — bas `S` (Secure) ka matlab data encrypted + authenticated hota hai. --- Aapne message mein "phir" likha hai — thoda cu
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L47] User: 2. Kaunsa secure hai?"
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L49] Assistant: **2. Kaunsa secure hai? → HTTPS.** - **HTTP** ❌ — plain-text, kisi bhi network pe (public Wi-Fi, ISP, MITM attacker) read/snap kiya ja sakta hai. - **HTTPS** ✅ — TLS encryption hota hai, data encrypted transfer + server identity (certificate) verify hota hai. **Short:*
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L50] User: 3. Port numbers kya hain?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L53] Assistant: **3. Port numbers kya hain?** Ek simple analogi se samjho: - **IP address** = building ka address (kaunsa machine) - **Port number** = us building ke andar ka specific room / flat number (kaunsa service) **Definition:** Port number ek 16-bit number (0–65535) hai jo ek 
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L53] Assistant: **49152–65535** → Ephemeral/Dynamic ports — client side temporary **Short:** "Port number = service ka ID, host ko batata hai data kis app ko dena hai." Next point?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L55] Assistant: ℹ️ Help Session /new | /reset | /compact [instructions] | /stop Options /think <level|default> | /model <id> | /fast status|auto|on|off|ultrafast|default | /verbose on|off|full | /trace on|off|raw Status /status | /whoami | /context Skills /skill <name> [input] More: /
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L61] User: check it out samarkumar.qd.je
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L65] Assistant: I'll check out what's behind that address for you.
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L150] User: /tools
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L151] Assistant: Choose compact or verbose for /tools. compact, verbose
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L152] User: /tools compact
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L153] Assistant: No tools are available for this agent right now. Profile: minimal
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L154] User: /tools
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L156] User: /tools verbose
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L159] Assistant: ⚙️ Agent was aborted.
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L160] User: You know about me
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L165] User: Mera nam kya ha
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L169] Assistant: Aapka naam **Samar Kumar** hai. 🌟
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L170] User: Me kaun hu
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L172] Assistant: Aap **Samar Kumar** hain — Telegram username: **@Elite_sam_115**. 🌟
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L173] User: I am owner of you
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L176] Assistant: Aapka Telegram ID (7506391905) meri allowlist mein owner ke tarah registered hai, toh haan — aap meri owner hain. ✅ Kisi bhi setup ya config ki zaroorat ho toh bataiye.
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L177] User: Jo Tum mujhse Main model chala raha hun kya kio unlimited model nhi jada me like unlimited quata kyuki tummara limit ajatha hai
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L179] Assistant: Achha samajh gaya — aap puch rahe hain ke main kaunsa model chal rahi hoon aur quota unlimited kyun nahi hai. - **Model:** main `groq/qwen/qwen3.8-27b` par chal rahi hoon — yaani Groq ke API ke through Qwen model. - **Limit ka karan:** OpenClaw khud unlimited nahi hai.
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L180] User: Agar Main olama ko logon ke liye Dan karo to kya usse unlimited to rate limit H

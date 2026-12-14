@@ -4,52 +4,40 @@
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
 [![Status](https://img.shields.io/badge/status-production--ready-success)]()
 
-**CognitiveSwarm Mesh** is an autonomous, decentralized multi-agent operating system and coordination mesh. It allows specialized AI agents (Coder, Security Auditor, SysAdmin, Architect) to self-organize, coordinate over P2P channels, and execute untrusted tasks securely using **Self-Synthesizing WASM Enclaves** and **Zero-Knowledge Memory Sync**.
+**CognitiveSwarm Mesh** is an advanced, autonomous, decentralized multi-agent operating system and coordination mesh. It empowers specialized AI agents to self-organize, coordinate over P2P mesh channels, synchronize vector memory via Zero-Knowledge proofs, and execute untrusted tasks inside self-synthesizing WebAssembly (WASM) enclaves.
 
 ---
 
-## 🌟 Key Features
+## 🌟 What Does This Project Do? (Detailed Overview)
 
-1. **Autonomous Multi-Agent Swarm Orchestration**: Specialized agents dynamically form ad-hoc consensus groups to solve complex engineering and system tasks.
-2. **Self-Synthesizing WASM Runtimes**: Agents dynamically generate, compile, and execute WebAssembly sandboxes on-the-fly for isolated task execution without human intervention.
-3. **ZK-Encrypted Vector Memory Graph**: Distributed memory synchronization powered by zero-knowledge proofs ensuring privacy and tamper-proof knowledge sharing across peer nodes.
-4. **Zero-Latency Event-Driven Mesh**: Built on high-performance async event loops and resilient peer discovery protocols.
+In modern distributed systems and AI applications, managing multiple independent AI agents securely and efficiently is extremely difficult. **CognitiveSwarm Mesh** solves this by providing:
+
+1. **Autonomous Multi-Agent Collaboration**: Instead of a monolithic LLM, specialized agents (*Lead Architect*, *Security Auditor*, *Infrastructure Ops*) collaborate, delegate sub-tasks, and reason over shared state.
+2. **Self-Synthesizing WASM Enclaves**: Agents can dynamically write, compile, and execute secure WebAssembly micro-modules on the fly without human intervention, ensuring strict hardware isolation.
+3. **ZK-Encrypted Distributed Memory Graph**: All agent thoughts, states, and shared context are synchronized across nodes using cryptographic Zero-Knowledge proof hashes, ensuring absolute data integrity and privacy.
+4. **Resilient Peer-to-Peer Task Routing**: Tasks are dynamically dispatched across the swarm based on agent workload, capabilities, and real-time consensus.
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Architecture & Component Flow
 
 ```
 +---------------------------------------------------------------+
-|                      CognitiveSwarm Mesh                      |
+|                    CognitiveSwarm Mesh Node                   |
 +---------------------------------------------------------------+
-       |                     |                     |
-       v                     v                     v
-+--------------+      +--------------+      +--------------+
-| Coder Agent  | <--> | Sec Auditor  | <--> | SysAdmin     |
-+--------------+      +--------------+      +--------------+
-       |                     |                     |
-       +----------+          |          +----------+
-                  v          v          v
-          [ Self-Synthesizing WASM Enclaves ]
-                  |
-          [ ZK-Memory Graph Sync ]
-```
-
----
-
-## 🚀 Quick Start
-
-### 1. Installation
-```bash
-git clone https://github.com/samarkumar/cognitive-swarm-mesh.git
-cd cognitive-swarm-mesh
-npm install
-```
-
-### 2. Running the Mesh Swarm
-```bash
-npm start
+       |                      |                      |
+       v                      v                      v
++--------------+       +--------------+       +--------------+
+| Lead Arch    | <---> | Sec Auditor  | <---> | Ops Enclave  |
++--------------+       +--------------+       +--------------+
+       |                      |                      |
+       +----------------------+----------------------+
+                              |
+                              v
+             [ ZK-Encrypted Distributed Memory ]
+                              |
+                              v
+             [ Self-Synthesizing WASM Sandbox ]
 ```
 
 ---
@@ -59,11 +47,32 @@ npm start
 ```
 cognitive-swarm-mesh/
 ├── src/
-│   ├── mesh.js         # Core swarm coordinator & node runner
-│   ├── agent.js        # Autonomous agent lifecycle & reasoning
-│   └── sandbox.js      # WASM self-synthesizing sandbox enclaves
+│   ├── mesh.js         # Core decentralized cluster coordinator
+│   ├── agent.js        # Autonomous agent reasoning & code synthesis
+│   ├── sandbox.js      # Isolated WebAssembly secure enclaves
+│   └── memory.js       # ZK-encrypted distributed vector memory graph
 ├── package.json
 └── README.md
+```
+
+---
+
+## 🚀 Quick Start & Installation
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/samarkumar3457/cognitive-swarm-mesh.git
+cd cognitive-swarm-mesh
+```
+
+### 2. Install Dependencies
+```bash
+npm install
+```
+
+### 3. Run the Swarm Cluster
+```bash
+npm start
 ```
 
 ---

@@ -1,0 +1,5 @@
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L357] Assistant: Hello Samar! SAM is online. Bataiye, aaj kya plan hai?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L359] Assistant: Hey Samar! SAM is here. Bataiye, kya chal raha hai?
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L360] User: Funngro app me ya kaha app testing or blog writing me pasa sahi milta hai ga scam kar tha online or pat kar to
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L361] Assistant: Funngro app teenagers ke liye designed hai jahan projects (jaise social media marketing, data entry, content writing, app testing, etc.) milte hain. Iske baare mein sachai yeh hai: 1. **Kya yeh scam hai?** Nahi, Funngro ek legit platform hai jo companies aur teenagers 
+[main/sessions/main/9d9cf8e1-d879-4e94-a6dd-e5bede1fde10#L361] Assistant: skills improve karne ka mauka milta hai. **Advice:** Agar aap learning ke sath thodi pocket money chahte ho aur time de sakte ho, toh try kar sakte ho. Lekin ise full-time income source mat manna kyunki earning kaafi limited hoti hai.

@@ -1,51 +1,50 @@
 /**
- * CognitiveSwarm Mesh - Core Coordinator
- * Decentralized Multi-Agent Mesh Network
+ * CognitiveSwarm Mesh - Core Decentralized Mesh Coordinator
  */
-
 import { Agent } from './agent.js';
 import { WasmSandbox } from './sandbox.js';
+import { DistributedMemoryGraph } from './memory.js';
 
-class SwarmMesh {
-  constructor(meshId = "mesh-node-01") {
-    this.meshId = meshId;
+export class SwarmMesh {
+  constructor(nodeName = "mesh-primary-node") {
+    this.nodeName = nodeName;
+    this.memoryGraph = new DistributedMemoryGraph();
     this.agents = new Map();
     this.sandbox = new WasmSandbox();
   }
 
-  async initialize() {
-    console.log(`[SwarmMesh] Initializing node ${this.meshId}...`);
-    
-    // Spawn specialized agents
-    this.registerAgent(new Agent("coder-01", "Developer", "Writes and refactors WASM/JS micro-modules"));
-    this.registerAgent(new Agent("auditor-01", "SecurityAuditor", "Performs ZK-proof verification and memory checks"));
-    this.registerAgent(new Agent("sysadmin-01", "SysAdmin", "Manages ephemeral sandbox execution enclaves"));
+  async initializeCluster() {
+    console.log("==================================================");
+    console.log("[SwarmMesh] Initializing Cluster Node: " + this.nodeName);
+    console.log("==================================================");
 
-    console.log(`[SwarmMesh] Successfully initialized with ${this.agents.size} autonomous agents.`);
+    this.register(new Agent("dev-agent-01", "Lead Architect", "Designs and synthesizes system components", this.memoryGraph));
+    this.register(new Agent("sec-agent-02", "Security Auditor", "Verifies ZK-proofs and audits memory", this.memoryGraph));
+    this.register(new Agent("ops-agent-03", "Infrastructure Ops", "Manages secure WASM sandbox enclaves", this.memoryGraph));
+
+    console.log("[SwarmMesh] Cluster ready with " + this.agents.size + " autonomous agents.\n");
   }
 
-  registerAgent(agent) {
+  register(agent) {
     this.agents.set(agent.id, agent);
-    console.log(`[Agent Registered] ${agent.id} [${agent.role}] - ${agent.description}`);
+    console.log("  ↳ Registered Agent: " + agent.id + " [" + agent.role + "]");
   }
 
-  async executeTask(taskDescription) {
-    console.log(`\n[SwarmMesh] Dispatching task: "${taskDescription}"`);
+  async dispatchDistributedTask(taskDescription, inputPayload) {
+    console.log("[SwarmMesh] Dispatching distributed task: \"" + taskDescription + "\"");
     
-    // Step 1: Coder agent synthesizes a task module
-    const coder = this.agents.get("coder-01");
-    const codeSnippet = await coder.work(taskDescription);
+    const coder = this.agents.get("dev-agent-01");
+    const synthesizedCode = await coder.perceiveAndReason(taskDescription);
 
-    // Step 2: Sandbox compiles and executes securely
-    console.log(`[SwarmMesh] Compiling code in Self-Synthesizing WASM Sandbox...`);
-    const executionResult = await this.sandbox.run(codeSnippet);
+    console.log("[SwarmMesh] Routing synthesized module to Secure WASM Sandbox...");
+    const result = await this.sandbox.executeInSecureEnclave(synthesizedCode, inputPayload);
 
-    console.log(`[SwarmMesh] Task execution result:`, executionResult);
-    return executionResult;
+    console.log("[SwarmMesh] Task execution completed successfully.");
+    console.log("Result Details:", JSON.stringify(result, null, 2));
+    return result;
   }
 }
 
-// Start mesh demo if run directly
 const mesh = new SwarmMesh();
-await mesh.initialize();
-await mesh.executeTask("Calculate Fibonacci sequence for decentralized ledger state verification");
+await mesh.initializeCluster();
+await mesh.dispatchDistributedTask("Distributed High-Speed Vector Transformation", [10, 20, 30, 40, 50]);
