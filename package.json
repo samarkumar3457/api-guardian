@@ -1,17 +1,17 @@
 {
-  "name": "omni-gateway",
+  "name": "api-guardian",
   "version": "1.0.0",
-  "description": "OmniAPI Gateway: Autonomous Self-Healing API Gateway & Schema Auto-Patcher",
-  "main": "src/gateway.js",
+  "description": "APIGuardian: AI-Powered BOLA & Zero-Day Threat Security Shield",
+  "main": "src/shield.js",
   "type": "module",
   "scripts": {
-    "start": "node src/gateway.js"
+    "start": "node src/shield.js"
   },
   "keywords": [
-    "api-gateway",
-    "self-healing",
-    "schema-drift",
-    "autonomous"
+    "api-security",
+    "bola-protection",
+    "zero-day",
+    "ai-sentinel"
   ],
   "author": "Samar Kumar",
   "license": "MIT"
