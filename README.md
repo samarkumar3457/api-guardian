@@ -7,6 +7,14 @@
 
 ---
 
+## 📸 Terminal Preview & Execution Mockup
+
+> *Here is what running **VectorCore** locally looks like in action:*
+
+![VectorCore Terminal Preview](assets/preview.svg)
+
+---
+
 ## 🌟 Executive Summary
 
 **VectorCore** is a next-generation, autonomous decentralized multi-agent operating system and execution mesh designed for distributed artificial intelligence. In traditional multi-agent architectures, agents rely on centralized orchestration servers and lack secure, hardware-isolated execution boundaries. 
