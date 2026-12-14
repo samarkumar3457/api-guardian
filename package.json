@@ -1,20 +1,19 @@
 {
-  "name": "vector-core",
+  "name": "omni-gateway",
   "version": "1.0.0",
-  "description": "VectorCore: Decentralized Autonomous Multi-Agent OS & ZK-WASM Mesh",
-  "main": "src/mesh.js",
+  "description": "OmniGateway: Autonomous Self-Healing API Gateway & AI Threat Defense Shield",
+  "main": "src/gateway.js",
   "type": "module",
   "scripts": {
-    "start": "node src/mesh.js",
+    "start": "node src/gateway.js",
     "test": "node --test"
   },
   "keywords": [
+    "api-gateway",
+    "self-healing",
+    "security-shield",
     "ai-agents",
-    "multi-agent",
-    "decentralized",
-    "wasm",
-    "autonomous",
-    "vector"
+    "bola-protection"
   ],
   "author": "Samar Kumar",
   "license": "MIT"
